@@ -1,0 +1,9 @@
+work/
+data/
+*.pt
+*.pth
+*.onnx
+*.tflite
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

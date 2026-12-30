@@ -1,0 +1,13 @@
+torch>=2.1
+torchvision
+segmentation-models-pytorch>=0.3.3
+timm
+albumentations>=1.4
+opencv-python
+numpy
+pandas
+matplotlib
+onnx
+# optional, for TFLite export and the phone benchmark
+# onnx2tf
+# tensorflow
